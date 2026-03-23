@@ -1,0 +1,71 @@
+.cs-section {
+  padding: 4rem 5%;
+  color: var(--text-primary);
+  min-height: 80vh;
+}
+.cs-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 3rem;
+  letter-spacing: -1px;
+}
+.cs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+.cs-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.cs-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  background: #111116;
+}
+.img-holder {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.cs-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.cs-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.cs-contact h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+.contact-methods {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.contact-methods button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.contact-methods button:hover {
+  background: var(--accent);
+  box-shadow: 0 5px 15px rgba(255, 51, 102, 0.4);
+}
